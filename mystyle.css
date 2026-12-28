@@ -1,9 +1,57 @@
 
-
-
 .logo{
 width: 80px;
 height: auto;
 text-align-last:left;
 font-style: oblique;
+}
+.header{
+    background-color: bisque;
+}
+
+.header-image{
+    float:left;
+    max-width: 300px;
+    width: 100%;
+    height:auto ;
+   margin-top: 2em;
+   padding-right: 2em;
+   text-align: right;
+}
+
+/* Riquadro con foto e titolo */
+.hero-box {
+  position: relative;
+  width: min(1080px, 92%);
+  margin: 16px auto 24px auto;
+  border-radius: 18px;
+  overflow: hidden;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color:purple;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6);
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 24px;
+}
+
+.hero-content h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
 }
