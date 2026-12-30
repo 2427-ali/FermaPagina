@@ -5,7 +5,7 @@ body {
 }
 
 .hero-wrapper{
-    background-color: bisque;
+    background-color:#faf7f2;
     padding: 24px 0 40px 0;
     width: 100%;
 }
@@ -113,3 +113,200 @@ ul {
   color: bisque;
 }
 
+
+
+.about-section {
+  width: min(1080px, 92%);
+  margin: 48px auto 64px auto;
+}
+
+/* Riquadro Filosofia */
+.filosofia-box {
+  background-color: #faf7f2; 
+  border: 3px solid #c86d51;
+  border-radius: 0; 
+  padding: 20px 24px;
+  margin: auto 0  auto 40px;
+  max-width: 720px;
+}
+
+.filosofia-box h2,
+.staff-block h2 {
+  color: #2c5e4f; 
+  margin: 0 0 14px 0;
+  font-size: 1.75rem;
+}
+
+.filosofia-box p {
+  margin: 0 0 12px 0;
+  line-height: 1.65;
+  color: #2b3330;
+  max-width: none;
+  text-align: justify;
+}
+
+.filosofia-box p:last-child {
+  margin-bottom: 0;
+}
+
+.staff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 24px;
+   margin-top: 84px;
+}
+
+.staff-card {
+  background-color: #faf7f2;
+  border: 3px solid #c86d51;
+  border-radius: 14px;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.staff-foto {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;       /* taglia la foto senza deformarla */
+  object-position: center top; /* evita di tagliare la testa */
+  border-radius: 50%;
+  border: 3px solid #2c5e4f;
+  margin-bottom: 14px;
+}
+
+.staff-card h3 {
+  margin: 0 0 4px 0;
+  color: #2c5e4f;
+  font-size: 1.15rem;
+}
+
+.staff-ruolo {
+  margin: 0 0 10px 0;
+  color: #c86d51; /* terracotta */
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+ 
+.staff-bio {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #2b3330;
+}
+
+@media (max-width: 600px) {
+  .filosofia-box {
+    padding: 20px;
+  }
+}
+
+
+
+
+
+
+.eventi-section {
+  width: min(1080px, 92%);
+  margin: 32px auto 64px auto;
+}
+
+.eventi-section h2 {
+  color: #2c5e4f;
+  margin: 0 0 18px 0;
+  font-size: 1.75rem;
+}
+
+.eventi-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.evento-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background-color: #faf7f2; /* crema */
+  border: 1px solid rgba(44, 94, 79, 0.22);
+  border-left: 6px solid #c86d51; /* terracotta */
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+.evento-data {
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  background-color: #2c5e4f; /* verde bosco */
+  color: #faf7f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.1;
+}
+
+.evento-data .giorno {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.evento-data .mese {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.evento-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.evento-info h3 {
+  margin: 0 0 4px 0;
+  color: #2c5e4f;
+  font-size: 1.05rem;
+}
+
+.evento-meta {
+  margin: 0 0 6px 0;
+  font-size: 0.85rem;
+  color: #c86d51; /* terracotta */
+  font-weight: 600;
+}
+
+.evento-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #2b3330;
+}
+
+.evento-btn {
+  flex-shrink: 0;
+  text-decoration: none;
+  background-color: #2c5e4f;
+  color: #faf7f2;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.evento-btn:hover {
+  background-color: #c86d51;
+}
+
+@media (max-width: 600px) {
+  .evento-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .evento-btn {
+    align-self: stretch;
+    text-align: center;
+  }
+}
