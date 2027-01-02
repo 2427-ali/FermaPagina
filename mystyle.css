@@ -215,7 +215,7 @@ ul {
 
 
 
-
+/* SEZIONE EVENTI*/
 .eventi-section {
   width: min(1080px, 92%);
   margin: 32px auto 64px auto;
@@ -419,7 +419,7 @@ overflow: hidden;
 }
 
 
-/*Podio*/ 
+/*PODIO*/ 
 .podio-section {
   max-width: 960px;
   width: 92%;
@@ -527,7 +527,6 @@ overflow: hidden;
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
-
 /* Su telefono mette i 3 riquadri in colonna, con il 1° posto in cima */
 @media (max-width: 720px) {
   .podio-grid {
@@ -538,6 +537,8 @@ overflow: hidden;
     order: -1;
   }
 }
+
+  /*MORE INFORMATION TASTO*/
 .libro-btn {
   flex-shrink: 0;
   text-decoration: none;
@@ -548,4 +549,116 @@ overflow: hidden;
   font-size: 0.9rem;
   font-weight: 500;
   white-space: nowrap;
+
+}
+.libro-btn:hover {
+  background-color: #c86d51;
+}
+
+/* HTML LIBRO 1-2-3*/
+.pagina-libro .scheda-libro {
+  max-width: 920px;
+  width: 92%;
+  margin: 48px auto 72px;
+}
+
+.pagina-libro .scheda-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 40px;
+  align-items: start;
+  border-top: 2px solid #2c5e4f;
+  padding-top: 28px;
+}
+
+.pagina-libro .scheda-copertina {
+  width: 100px;
+  max-width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border: 1px solid rgba(44, 94, 79, 0.35);
+  border-radius: 0;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.pagina-libro .scheda-dati {
+  margin: 18px 0 0;
+  border-top: 1px solid rgba(44, 94, 79, 0.25);
+}
+
+.pagina-libro .scheda-dati > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(44, 94, 79, 0.15);
+  font-size: 0.9rem;
+}
+
+.pagina-libro .scheda-dati dt {
+  color: #555;
+}
+
+.pagina-libro .scheda-dati dd {
+  margin: 0;
+  color: #2c5e4f;
+  font-weight: 600;
+  text-align: right;
+}
+
+.pagina-libro .scheda-posizione {
+  margin: 0 0 6px;
+  color: #c86d51;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.pagina-libro .scheda-testo h1 {
+  margin: 0 0 8px;
+  color: #2c5e4f;
+  font-size: 2rem;
+  line-height: 1.15;
+}
+
+.pagina-libro .scheda-sottotitolo {
+  margin: 0 0 24px;
+  color: #555;
+  font-size: 1.05rem;
+}
+
+.pagina-libro .scheda-citazione {
+  margin: 0 0 24px;
+  padding: 12px 18px;
+  background-color: #faf7f2;
+  border-left: 3px solid #c86d51;
+  color: #2c5e4f;
+}
+.pagina-libro .torna-link {
+  flex-shrink: 0;
+  text-decoration: none;
+  background-color: #2c5e4f;
+  color: #faf7f2;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.pagina-libro .torna-link:hover{
+  background-color: #c86d51;
+
+}
+@media (max-width: 760px) {
+  .pagina-libro .scheda-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .pagina-libro .scheda-copertina {
+    max-width: 220px;
+  }
 }
