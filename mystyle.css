@@ -156,6 +156,7 @@ ul {
   margin: 0 0 18px 0; /* 0 sopra, 18px sotto verso la griglia */
   color: #2c5e4f;
   font-size: 1.75rem;
+  text-align: center;
 }
 
 .staff-grid {
@@ -225,6 +226,7 @@ ul {
   color: #2c5e4f;
   margin: 0 0 18px 0;
   font-size: 1.75rem;
+  text-align: center;
 }
 
 .eventi-grid {
@@ -451,20 +453,6 @@ overflow: hidden;
   gap: 6px;
 }
 
-/* Altezze diverse per creare il gradino del podio */
-.podio-card.primo {
-  border: 3px solid #c86d51;
-  padding-top: 8px;
-  padding-bottom: 18px;
-}
-
-.podio-card.secondo {
-  padding-top: 8px;
-}
-
-.podio-card.terzo {
-  padding-top: 8px;
-}
 
 .podio-posizione {
   font-size: 1.8rem;
@@ -475,7 +463,7 @@ overflow: hidden;
 
 .podio-card.secondo .podio-posizione,
 .podio-card.terzo .podio-posizione {
-  color: #2c5e4f;
+color: #2c5e4f;
 }
 
 /* Regola base valida per TUTTE E 3 le copertine */
@@ -506,7 +494,7 @@ overflow: hidden;
 
 
 .podio-card h3 {
-  margin: 4px 0 0 0;
+  margin: 8px 0 0 0;
   color: #2c5e4f;
   font-size: 1.1rem;
 }
@@ -519,7 +507,7 @@ overflow: hidden;
 
 .podio-genere {
   margin-top: 4px;
-  border: 1px solid #c86d51;
+  border: 3px solid #c86d51;
   border-radius: 0;
   color: #c86d51;
   padding: 3px 10px;
